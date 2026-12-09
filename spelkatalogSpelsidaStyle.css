@@ -99,3 +99,271 @@ a {
     --knapp: rgba(156, 243, 228, 1);
     --variable-collection-contrast: rgba(156, 243, 228, 1);
 }
+
+.gissa-nummer {
+  background-color: var(--menyer);
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.gissa-nummer .frame {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+  position: absolute;
+  top: calc(50.00% - 34px);
+  left: calc(50.00% - 50px);
+}
+
+.gissa-nummer .text-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Playfair Display-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--text);
+  font-size: 36px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.gissa-nummer .klar-knapp {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  width: 224px;
+  height: 86px;
+  background-color: var(--variable-collection-contrast);
+  border-radius: 20px;
+}
+
+.gissa-nummer .div {
+  position: absolute;
+  width: 85.71%;
+  height: 62.79%;
+  top: 18.60%;
+  left: 5.80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Playfair Display-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--text);
+  font-size: 32px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+
+
+
+.mattequiz {
+  background-color: var(--menyer);
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.mattequiz .frame {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+  position: absolute;
+  top: calc(50.00% - 34px);
+  left: calc(50.00% - 50px);
+}
+
+.mattequiz .text-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Playfair Display-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--text);
+  font-size: 36px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.mattequiz .klar-knapp {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  width: 224px;
+  height: 86px;
+  background-color: var(--variable-collection-contrast);
+  border-radius: 20px;
+}
+
+.mattequiz .div {
+  position: absolute;
+  width: 85.71%;
+  height: 62.79%;
+  top: 18.60%;
+  left: 5.80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Playfair Display-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--text);
+  font-size: 32px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.memory {
+  background-color: var(--menyer);
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.memory .frame {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+  position: absolute;
+  top: calc(50.00% - 34px);
+  left: calc(50.00% - 50px);
+}
+
+.memory .text-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Playfair Display-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--text);
+  font-size: 36px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.memory .klar-knapp {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  width: 224px;
+  height: 86px;
+  background-color: var(--variable-collection-contrast);
+  border-radius: 20px;
+}
+
+.memory .div {
+  position: absolute;
+  width: 85.71%;
+  height: 62.79%;
+  top: 18.60%;
+  left: 5.80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Playfair Display-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--text);
+  font-size: 32px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.fake-spel {
+  background-color: var(--menyer);
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.fake-spel .frame {
+  flex-direction: column;
+  width: 274px;
+  align-items: flex-start;
+  position: absolute;
+  top: calc(50.00% - 44px);
+  left: calc(50.00% - 137px);
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+}
+
+.fake-spel .div-wrapper {
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+}
+
+.fake-spel .text-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Playfair Display-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--text);
+  font-size: 36px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.fake-spel .klar-knapp {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  width: 224px;
+  height: 86px;
+  background-color: var(--variable-collection-contrast);
+  border-radius: 20px;
+}
+
+.fake-spel .div {
+  position: absolute;
+  width: 85.71%;
+  height: 62.79%;
+  top: 18.60%;
+  left: 5.80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Playfair Display-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--text);
+  font-size: 32px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
