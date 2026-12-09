@@ -1,0 +1,102 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+
+* {
+    -webkit-font-smoothing: antialiased;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0px;
+    min-height: 100%;
+}
+
+/* a blue color as a generic focus style */
+button:focus-visible {
+    outline: 2px solid #4a90e2 !important;
+    outline: -webkit-focus-ring-color auto 5px !important;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* @FONTWARNING[{"type": "restricted", "family": "Playfair Display-Regular", "weight": "400", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+    font-family: "Playfair Display-Regular";
+    src: local("Playfair Display-Regular");
+}
+
+.lrande {
+    background-color: var(--bakgrund);
+    width: 100%;
+    min-width: 1440px;
+    min-height: 1024px;
+    position: relative;
+}
+
+.lrande .klar-knapp {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    width: 224px;
+    height: 86px;
+    background-color: var(--variable-collection-contrast);
+    border-radius: 20px;
+}
+
+.lrande .text-wrapper {
+    position: absolute;
+    width: 85.71%;
+    height: 62.79%;
+    top: 18.60%;
+    left: 5.80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Playfair Display-Regular", Helvetica;
+    font-weight: 400;
+    color: var(--text);
+    font-size: 32px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.lrande .ordfrrdsspel {
+    position: absolute;
+    top: 33px;
+    left: 29px;
+    width: 333px;
+    height: 222px;
+    background-image: url(./img/image-10.png);
+    background-size: 100% 100%;
+}
+
+.lrande .mattespel {
+    display: flex;
+    flex-direction: column;
+    width: 333px;
+    align-items: flex-start;
+    gap: 10px;
+    position: absolute;
+    top: 271px;
+    left: 29px;
+}
+
+.lrande .image {
+    position: relative;
+    align-self: stretch;
+    width: 100%;
+    height: 222px;
+}
+
+:root {
+    --text: rgba(118, 0, 53, 1);
+    --bakgrund: rgba(156, 208, 243, 1);
+    --menyer: rgba(139, 163, 231, 1);
+    --bakgrund-variation: rgba(198, 221, 243, 1);
+    --knapp: rgba(156, 243, 228, 1);
+    --variable-collection-contrast: rgba(156, 243, 228, 1);
+}
