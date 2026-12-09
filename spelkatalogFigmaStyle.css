@@ -1,0 +1,355 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+* {
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0px;
+  min-height: 100%;
+}
+/* a blue color as a generic focus style */
+button:focus-visible {
+  outline: 2px solid #4a90e2 !important;
+  outline: -webkit-focus-ring-color auto 5px !important;
+}
+a {
+  text-decoration: none;
+}
+/* @FONTWARNING[{"type": "restricted", "family": "Playfair Display-Regular", "weight": "400", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+  font-family: "Playfair Display-Regular";
+  src: local("Playfair Display-Regular");
+}
+
+
+.startsida {
+  background-color: var(--bakgrund);
+  overflow: hidden;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.startsida .line {
+  position: absolute;
+  top: 140px;
+  left: 480px;
+  width: 7px;
+  height: 884px;
+}
+
+.startsida .img {
+  position: absolute;
+  top: 140px;
+  left: 960px;
+  width: 7px;
+  height: 884px;
+}
+
+.startsida .scrolla-ner-knapp {
+  display: flex;
+  width: 130px;
+  height: 100px;
+  align-items: center;
+  gap: 10px;
+  padding: 21px 61px;
+  position: absolute;
+  top: 900px;
+  left: 1285px;
+}
+
+.startsida .rectangle {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: var(--variable-collection-contrast);
+  border-radius: 20px;
+}
+
+.startsida .arrow {
+  position: relative;
+  width: 36.81px;
+  height: 55.55px;
+  margin-left: -18.11px;
+  margin-right: -10.71px;
+}
+
+.startsida .frame {
+  display: flex;
+  flex-direction: column;
+  width: 481px;
+  align-items: center;
+  gap: 30px;
+  position: absolute;
+  top: 140px;
+  left: 0;
+}
+
+.startsida .text-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  height: 63px;
+  margin-top: -1px;
+  font-family: "Playfair Display-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--text);
+  font-size: 32px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.startsida .memoryspel {
+  position: relative;
+  width: 333px;
+  height: 222px;
+  background-image: url(./img/OIP-3-1.png);
+  background-size: 100% 100%;
+}
+
+.startsida .image-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 333px;
+  align-items: flex-start;
+  gap: 10px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.startsida .image {
+  width: 333px;
+  position: relative;
+  height: 222px;
+}
+
+.startsida .schackspel {
+  position: relative;
+  width: 333px;
+  height: 222px;
+  background-image: url(./img/image-9.png);
+  background-size: 100% 100%;
+}
+
+.startsida .div {
+  display: flex;
+  flex-direction: column;
+  width: 481px;
+  align-items: center;
+  gap: 30px;
+  position: absolute;
+  top: 140px;
+  left: 481px;
+}
+
+.startsida .image-2 {
+  align-self: stretch;
+  width: 100%;
+  position: relative;
+  height: 222px;
+}
+
+.startsida .ordfrrdsspel {
+  position: relative;
+  width: 333px;
+  height: 222px;
+  background-image: url(./img/image-10.png);
+  background-size: 100% 100%;
+}
+
+.startsida .frame-2 {
+  display: flex;
+  flex-direction: column;
+  width: 478px;
+  align-items: center;
+  gap: 30px;
+  position: absolute;
+  top: 140px;
+  left: 962px;
+}
+
+.startsida .fashion-show-spel {
+  position: relative;
+  width: 333px;
+  height: 222px;
+  background-image: url(./img/384-1.png);
+  background-size: 100% 100%;
+}
+
+.startsida .dress-to-impress {
+  position: relative;
+  width: 333px;
+  height: 222px;
+  background-image: url(./img/image-7.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.startsida .gissa-nummer-spel {
+  position: absolute;
+  top: 0;
+  left: -48px;
+  width: 1488px;
+  height: 140px;
+}
+
+.startsida .rectangle-2 {
+  position: absolute;
+  width: 96.77%;
+  height: 100%;
+  top: 0;
+  left: 3.23%;
+  background-color: var(--menyer);
+}
+
+.startsida .rectangle-3 {
+  position: absolute;
+  width: 3.23%;
+  height: 0;
+  top: 0;
+  left: 0;
+  background-color: #d9d9d9;
+}
+
+.startsida .rectangle-4 {
+  position: absolute;
+  width: 20.56%;
+  height: 60.00%;
+  top: 20.00%;
+  left: 5.44%;
+  background-color: var(--bakgrund);
+  border-radius: 20px;
+}
+
+.startsida .text-wrapper-2 {
+  position: absolute;
+  width: 18.01%;
+  height: 38.57%;
+  top: 27.86%;
+  left: 6.72%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Playfair Display-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--text);
+  font-size: 50px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.startsida .line-2 {
+  position: absolute;
+  width: 71.84%;
+  height: 100%;
+  top: 0;
+  left: 28.16%;
+}
+
+.startsida .frame-3 {
+  position: absolute;
+  width: 66.40%;
+  height: 71.43%;
+  top: 14.29%;
+  left: 31.79%;
+}
+
+.startsida .rectangle-5 {
+  position: absolute;
+  top: 11px;
+  left: 5px;
+  width: 136px;
+  height: 77px;
+  background-color: var(--variable-collection-contrast);
+  border-radius: 20px;
+}
+
+.startsida .rectangle-6 {
+  position: absolute;
+  top: 26px;
+  left: 174px;
+  width: 618px;
+  height: 47px;
+  background-color: var(--bakgrund-variation);
+  border-radius: 30px;
+}
+
+.startsida .logga-in-knapp {
+  position: absolute;
+  top: 12px;
+  left: 836px;
+  width: 152px;
+  height: 76px;
+  display: flex;
+  background-color: var(--knapp);
+  border-radius: 20px;
+}
+
+.startsida .text-wrapper-3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  width: 152px;
+  font-family: "Playfair Display-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--text);
+  font-size: 32px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.startsida .text-wrapper-4 {
+  position: absolute;
+  top: 26px;
+  left: 199px;
+  width: 96px;
+  height: 47px;
+  display: flex;
+  align-items: center;
+  font-family: "Playfair Display-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--text);
+  font-size: 30px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.startsida .text-wrapper-5 {
+  position: absolute;
+  top: 11px;
+  left: 5px;
+  width: 136px;
+  height: 77px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Playfair Display-Regular", Helvetica;
+  font-weight: 400;
+  color: var(--text);
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+
+:root {
+  --text: rgba(118, 0, 53, 1);
+  --bakgrund: rgba(156, 208, 243, 1);
+  --menyer: rgba(139, 163, 231, 1);
+  --bakgrund-variation: rgba(198, 221, 243, 1);
+  --knapp: rgba(156, 243, 228, 1);
+  --variable-collection-contrast: rgba(156, 243, 228, 1);
+}
