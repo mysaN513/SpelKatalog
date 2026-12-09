@@ -1,0 +1,101 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+
+* {
+    -webkit-font-smoothing: antialiased;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0px;
+    min-height: 100%;
+}
+
+/* a blue color as a generic focus style */
+button:focus-visible {
+    outline: 2px solid #4a90e2 !important;
+    outline: -webkit-focus-ring-color auto 5px !important;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* @FONTWARNING[{"type": "restricted", "family": "Playfair Display-Regular", "weight": "400", "style": "normal", "allowsCrossOrigin": false}] */
+
+@font-face {
+    font-family: "Playfair Display-Regular";
+    src: local("Playfair Display-Regular");
+}
+
+.tic-tac-toe {
+    background-color: var(--menyer);
+    width: 100%;
+    min-width: 1440px;
+    min-height: 1024px;
+    position: relative;
+}
+
+.tic-tac-toe .frame {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px;
+    position: absolute;
+    top: calc(50.00% - 34px);
+    left: calc(50.00% - 50px);
+}
+
+.tic-tac-toe .text-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    margin-top: -1px;
+    font-family: "Playfair Display-Regular", Helvetica;
+    font-weight: 400;
+    color: var(--text);
+    font-size: 36px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+.tic-tac-toe .klar-knapp {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    width: 224px;
+    height: 86px;
+    background-color: var(--variable-collection-contrast);
+    border-radius: 20px;
+}
+
+.tic-tac-toe .div {
+    position: absolute;
+    width: 85.71%;
+    height: 62.79%;
+    top: 18.60%;
+    left: 5.80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Playfair Display-Regular", Helvetica;
+    font-weight: 400;
+    color: var(--text);
+    font-size: 32px;
+    text-align: center;
+    letter-spacing: 0;
+    line-height: normal;
+}
+
+:root {
+    --text: rgba(118, 0, 53, 1);
+    --bakgrund: rgba(156, 208, 243, 1);
+    --menyer: rgba(139, 163, 231, 1);
+    --bakgrund-variation: rgba(198, 221, 243, 1);
+    --knapp: rgba(156, 243, 228, 1);
+    --variable-collection-contrast: rgba(156, 243, 228, 1);
+}
