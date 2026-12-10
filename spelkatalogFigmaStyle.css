@@ -23,7 +23,7 @@ img {
 }
 
 @font-face {
-  font-family: "Playfair Display-Regular";
+  font-family: "Playfair Display-Regular","Times New Roman", Times, serif;
   src: local("Playfair Display-Regular");
 }
 
@@ -102,7 +102,7 @@ img {
   align-self: stretch;
   height: 63px;
   margin-top: -1px;
-  font-family: "Playfair Display-Regular", Helvetica;
+  font-family: "Playfair Display-Regular", "Times New Roman", Times, serif;
   font-weight: 400;
   color: var(--text);
   font-size: 32px;
@@ -247,7 +247,7 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: "Playfair Display-Regular", Helvetica;
+  font-family: "Playfair Display-Regular", "Times New Roman", Times, serif;
   font-weight: 400;
   color: var(--text);
   font-size: 50px;
@@ -310,7 +310,7 @@ img {
   justify-content: center;
   flex: 1;
   width: 152px;
-  font-family: "Playfair Display-Regular", Helvetica;
+  font-family: "Playfair Display-Regular", "Times New Roman", Times, serif;
   font-weight: 400;
   color: var(--text);
   font-size: 32px;
@@ -327,7 +327,7 @@ img {
   height: 47px;
   display: flex;
   align-items: center;
-  font-family: "Playfair Display-Regular", Helvetica;
+  font-family: "Playfair Display-Regular", "Times New Roman", Times, serif;
   font-weight: 400;
   color: var(--text);
   font-size: 30px;
@@ -344,7 +344,7 @@ img {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: "Playfair Display-Regular", Helvetica;
+  font-family: "Playfair Display-Regular", "Times New Roman", Times, serif;
   font-weight: 400;
   color: var(--text);
   font-size: 20px;

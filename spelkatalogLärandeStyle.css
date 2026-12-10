@@ -24,7 +24,7 @@ a {
 /* @FONTWARNING[{"type": "restricted", "family": "Playfair Display-Regular", "weight": "400", "style": "normal", "allowsCrossOrigin": false}] */
 
 @font-face {
-    font-family: "Playfair Display-Regular";
+    font-family: "Playfair Display-Regular","Times New Roman", Times, serif;
     src: local("Playfair Display-Regular");
 }
 
@@ -55,7 +55,7 @@ a {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-family: "Playfair Display-Regular", Helvetica;
+    font-family: "Playfair Display-Regular", "Times New Roman", Times, serif;
     font-weight: 400;
     color: var(--text);
     font-size: 32px;
