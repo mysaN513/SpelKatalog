@@ -70,7 +70,8 @@ a {
     left: 27px;
     width: 333px;
     height: 222px;
-    background-image: url(./img/384-1.png);
+    border-radius: 40px;
+    background-image: url(fashionBild.webp);
     background-size: 100% 100%;
 }
 
@@ -80,7 +81,8 @@ a {
     left: 27px;
     width: 333px;
     height: 222px;
-    background-image: url(./img/image-7.png);
+    border-radius: 40px;
+    background-image: url(dtiBild.webp);
     background-size: cover;
     background-position: 50% 50%;
 }
