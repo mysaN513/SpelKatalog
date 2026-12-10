@@ -65,7 +65,8 @@ a {
   left: 36px;
   width: 333px;
   height: 222px;
-  background-image: url(./img/image-12.png);
+  border-radius: 40px;
+  background-image: url(nummerBild.webp);
   background-size: 100% 100%;
 }
 
@@ -75,7 +76,8 @@ a {
   left: 36px;
   width: 333px;
   height: 222px;
-  background-image: url(./img/OIP-3-1.png);
+  border-radius: 40px;
+  background-image: url(memoryBild.webp);
   background-size: 100% 100%;
 }
 
@@ -93,6 +95,7 @@ a {
 .logik .image {
   position: relative;
   width: 333px;
+  border-radius: 40px;
   height: 222px;
 }
 
@@ -102,7 +105,8 @@ a {
   left: 36px;
   width: 333px;
   height: 222px;
-  background-image: url(./img/image-9.png);
+  border-radius: 40px;
+  background-image: url(schackBild.webp);
   background-size: 100% 100%;
 }
 
