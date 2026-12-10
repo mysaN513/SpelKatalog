@@ -115,8 +115,10 @@ img {
   position: relative;
   width: 333px;
   height: 222px;
-  
   background-size: 100% 100%;
+  border-width: 10px;
+  border-style: solid;
+  border-color: var(--knapp);
 }
 
 .startsida .image-wrapper {
@@ -133,6 +135,9 @@ img {
   width: 333px;
   position: relative;
   height: 222px;
+  border-width: 10px;
+  border-style: solid;
+  border-color: var(--knapp);
 }
 
 .startsida .schackspel {
@@ -141,6 +146,9 @@ img {
   height: 222px;
   background-image: url(schackBild.webp);
   border-radius: 40px;
+  border-width: 10px;
+  border-style: solid;
+  border-color: var(--knapp);
   background-size: 100% 100%;
 }
 
@@ -161,6 +169,9 @@ img {
   width: 100%;
   position: relative;
   height: 222px;
+  border-width: 10px;
+  border-style: solid;
+  border-color: var(--knapp);
 }
 
 .startsida .ordfrrdsspel {
@@ -170,6 +181,9 @@ img {
   background-image: url(ordBild.webp);
   border-radius: 40px;
   background-size: 100% 100%;
+  border-width: 10px;
+  border-style: solid;
+  border-color: var(--knapp);
 }
 
 .startsida .frame-2 {
@@ -190,6 +204,9 @@ img {
   background-image: url(fashionBild.webp);
   border-radius: 40px;
   background-size: 100% 100%;
+  border-width: 10px;
+  border-style: solid;
+  border-color: var(--knapp);
 }
 
 .startsida .dress-to-impress {
@@ -200,6 +217,9 @@ img {
   border-radius: 40px;
   background-size: cover;
   background-position: 50% 50%;
+  border-width: 10px;
+  border-style: solid;
+  border-color: var(--knapp);
 }
 
 .startsida .gissa-nummer-spel {
