@@ -1,0 +1,10 @@
+Dokumentation av gruppen Zinnia's arbete:
+Vi skapade först en planering, där vi kom överens om spelkatalogens innehåll, färger och övrigt utseende.
+När vi skapat planeringen kunde 1orna börja med Figma och 2orna med funktionaliteten.
+I Figma skapade vi olika frames för det vi i gruppen kommit överens om, som bland annat en startsida, en sida för att logga in och sidor för spelkategorierna.
+När allt i Figma var klart exporterades koden med hjälp av Anima så att det blev till html och css kod.
+På grund av att länkarna som skrivits i koden inte existerade, så la vi till nya som ledde till rätt bild eller css-dokument.
+Vissa saker, som bland annat borders, försvunna delar och fonter, la vi även till efteråt.
+När allt det var klart så såg sidorna korrekta ut igen.
+
+(Skriv om 2ornas arbete.)
